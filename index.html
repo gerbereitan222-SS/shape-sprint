@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#10142b">
+<title>Shape Sprint</title>
+<link rel="stylesheet" href="style.css">
+<style>.touch-controls.hidden{display:none!important}</style>
+</head>
+<body>
+<div id="loadingScreen" class="loading-screen" role="status" aria-live="polite">
+<div class="loading-logo">
+<span>
+</span>
+<strong>SHAPE SPRINT</strong>
+</div>
+<div class="loading-bar">
+<i>
+</i>
+</div>
+<small>LOADING ARCADE SYSTEMS</small>
+</div>
+<main class="game-shell" aria-label="Shape Sprint platform game">
+<canvas id="game" width="960" height="540" tabindex="0" aria-label="Shape Sprint. A/D or arrows move; Space jumps.">
+</canvas>
+<button id="menuButton" class="game-menu-button" type="button">MENU</button>
+<button id="levelBackButton" class="level-back-button" type="button" hidden aria-label="Back to Main Menu">&#8592; BACK</button>
+<div class="touch-controls" aria-label="Touch controls">
+<div class="touch-move">
+<button data-control="left" aria-label="Move left">&#9664;</button>
+<button data-control="right" aria-label="Move right">&#9654;</button>
+</div>
+<button class="pause-button" data-control="pause" aria-label="Pause">&#10074;&#10074;</button>
+<button class="jump-button" data-control="jump" aria-label="Jump">JUMP</button>
+</div>
+<p class="controls">Move: A/D or &larr;/&rarr; &nbsp;&bull;&nbsp; Jump: Space, W, or &uarr; &nbsp;&bull;&nbsp; Pause: P</p>
+<p id="gameStatus" class="sr-only" aria-live="polite">
+</p>
+</main>
+<section id="mobileHub" class="mobile-hub" hidden aria-label="Shape Sprint main menu">
+<header>
+<div>
+<small>PROGRESS</small>
+<strong id="mobileLevels">1 / 10 LEVELS</strong>
+</div>
+<span id="mobileCoins">COINS 0</span>
+<span id="mobileStars">STARS 0 / 30</span>
+<button type="button" data-main-item="7" aria-label="Settings">&#9881;</button>
+</header>
+<div class="mobile-logo">SHAPE <em>SPRINT</em>
+</div>
+<button class="mobile-play" type="button" data-main-item="0">
+<strong id="mobilePlayLabel">PLAY</strong>
+<small id="mobilePlayDetail">START YOUR FIRST RUN</small>
+</button>
+<div class="mobile-card-grid">
+<button type="button" data-main-item="1">
+<b>&#9638;</b>
+<span>LEVEL SELECT<small>Choose and improve your stars.</small>
+</span>
+<i data-badge="1">
+</i>
+</button>
+<button type="button" data-main-item="2">
+<b>&#9671;</b>
+<span>SHOP<small>Customize your Shape.</small>
+</span>
+</button>
+<button type="button" data-main-item="5">
+<b>!</b>
+<span>CHALLENGES<small>Daily &amp; Weekly quests.</small>
+</span>
+<i data-badge="5">
+</i>
+</button>
+<button type="button" data-main-item="4">
+<b>&#9733;</b>
+<span>ACHIEVEMENTS<small>Track accomplishments.</small>
+</span>
+<i data-badge="4">
+</i>
+</button>
+<button type="button" data-main-item="3">
+<b>?</b>
+<span>TUTORIAL<small>Learn how to play.</small>
+</span>
+<i data-badge="3">
+</i>
+</button>
+<button type="button" data-main-item="6">
+<b>&#9635;</b>
+<span>STATS<small>View your progress.</small>
+</span>
+</button>
+</div>
+<button class="mobile-loadout" type="button" data-main-item="2">
+<span class="mobile-trail">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<span id="mobileAvatar" class="mobile-avatar">
+</span>
+<span>
+<small>CURRENT LOADOUT</small>
+<strong id="mobileLoadout">Default â€¢ Default â€¢ Default</strong>
+</span>
+</button>
+<footer id="mobileAchievements">0 / 30 ACHIEVEMENTS</footer>
+</section>
+<div id="saveModal" class="save-modal" hidden role="dialog" aria-modal="true" aria-labelledby="saveModalTitle">
+<section>
+<h2 id="saveModalTitle">SAVE BACKUP</h2>
+<p id="saveModalMessage">Copy this code somewhere safe.</p>
+<textarea id="saveCode" spellcheck="false" autocomplete="off" aria-label="Shape Sprint save backup code">
+</textarea>
+<div class="save-actions">
+<button id="saveCancel" type="button">CANCEL</button>
+<button id="saveAction" type="button">COPY CODE</button>
+</div>
+</section>
+</div>
+<script src="game.js">
+</script>
+</body>
+</html>
